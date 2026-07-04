@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome — Your License, Your Empire</title>
+</head>
+<body style="margin:0;background:#f4f3f0;">
+
+<!-- ============================================================= -->
+<!--  TEACHABLE INSTRUCTIONS                                       -->
+<!--  Open your lesson > add a "Code" / Custom HTML block, then    -->
+<!--  copy EVERYTHING between the two markers below into it.       -->
+<!--  (Do NOT copy the <!DOCTYPE>, <html>, <head> or <body> tags.) -->
+<!--  Recommended placement: first lesson in the course, before    -->
+<!--  Chapter 1.                                                   -->
+<!-- ============================================================= -->
+
+<!-- ========================== PASTE START ========================== -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,900;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+.yle{
+  --gold:#C8A150;--gold-light:#E4C67E;--gold-deep:#9A7322;
+  --bg:#0C0C0E;--panel:#16161A;--panel-2:#1B1B21;--hair:rgba(255,255,255,.09);
+  --text:#EDEAE3;--muted:#9C988D;--faint:#6E6B63;--white:#FFFFFF;
+  --teal:#3FC7B4;--violet:#9A86F0;--coral:#F0796B;--pink:#E8729F;--sky:#56AEDE;--amber:#E8B24C;--sage:#4FCB93;
+  background:var(--bg);color:var(--text);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:18px;line-height:1.82;font-weight:400;-webkit-font-smoothing:antialiased;
+  max-width:880px;width:100%;margin:0 auto;border-radius:22px;overflow:hidden;
+  text-align:left;letter-spacing:.002em;
+}
+.yle *,.yle *::before,.yle *::after{box-sizing:border-box;margin:0;padding:0}
+.yle button{font:inherit;background:none;border:none;color:inherit;cursor:pointer;letter-spacing:inherit}
+.yle a{color:inherit;text-decoration:none}
+.yle ::selection{background:rgba(200,161,80,.3);color:#fff}
+
+.yle-body{padding:6px 44px 76px}
+.yle-read{max-width:660px;margin:0 auto}
+
+.yle-anim .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.6,.2,1),transform .7s cubic-bezier(.2,.6,.2,1)}
+.yle-anim .reveal.visible{opacity:1;transform:none}
+.yle-shown .reveal{opacity:1!important;transform:none!important;transition:none!important}
+.yle-shown .path-card,.yle-shown .map-card,.yle-shown .promise-card{opacity:1!important;transform:none!important;transition:none!important}
+
+/* HERO */
+.yle-hero{position:relative;overflow:hidden}
+.yle-hero-bg{position:absolute;inset:0;background:repeating-linear-gradient(135deg,#141419 0,#141419 13px,#191920 13px,#191920 26px)}
+.yle-hero-grad{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 0%,rgba(200,161,80,.16),transparent 60%),linear-gradient(180deg,rgba(12,12,14,.55) 0%,rgba(12,12,14,.78) 55%,rgba(12,12,14,.97) 100%)}
+.yle-hero-inner{position:relative;z-index:2;padding:86px 40px 78px;text-align:center}
+.cover-eyebrow{font-size:11px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:42px}
+.cover-title-main{font-family:'Playfair Display',serif;font-size:54px;font-weight:900;color:#fff;line-height:1.02;display:block;letter-spacing:-.01em}
+.cover-title-gold{font-family:'Playfair Display',serif;font-size:54px;font-weight:600;font-style:italic;color:var(--gold-light);line-height:1.1;display:block}
+.cover-rule{width:54px;height:1px;background:var(--gold);margin:30px auto}
+.cover-chapter-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.cover-chapter-title{font-family:'Playfair Display',serif;font-size:30px;font-weight:600;color:#fff;line-height:1.25;margin-bottom:28px}
+.cover-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:18px;color:var(--gold-light);max-width:560px;margin:0 auto 34px;line-height:1.6;padding:20px 0;border-top:1px solid rgba(200,161,80,.28);border-bottom:1px solid rgba(200,161,80,.28)}
+.cover-byline{font-size:12px;color:var(--faint);letter-spacing:.08em}
+
+/* SECTION DIVIDER */
+.yle-sec{display:flex;align-items:baseline;gap:16px;margin:78px 0 26px}
+.yle-sec-idx{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;color:var(--gold);flex-shrink:0}
+.yle-sec-label{font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);white-space:nowrap;flex-shrink:0}
+.yle-sec-line{flex:1;height:1px;background:linear-gradient(90deg,var(--hair),transparent)}
+
+/* TYPE */
+.yle h2{font-family:'Playfair Display',serif;font-size:33px;font-weight:700;color:#fff;line-height:1.18;margin-bottom:22px;letter-spacing:-.01em;text-wrap:balance}
+.yle h3{font-size:13px;font-weight:600;color:var(--gold);letter-spacing:.16em;text-transform:uppercase;margin:34px 0 12px}
+.yle p{margin-bottom:20px;color:var(--text);font-size:18px;line-height:1.82;text-wrap:pretty}
+.yle p strong{color:#fff;font-weight:600}
+.yle-lead{font-size:20px;color:#fff;line-height:1.7}
+
+.callout{border-left:2px solid var(--gold);padding:22px 26px;background:linear-gradient(135deg,rgba(200,161,80,.07),rgba(200,161,80,.02));border-radius:0 10px 10px 0;margin:34px 0;font-size:17px;color:var(--text);line-height:1.7}
+.callout strong{color:var(--gold);font-weight:600;display:block;margin-bottom:8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.key-point{background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:30px 34px;margin:42px 0}
+.key-point p{color:var(--text);font-size:19px;font-weight:400;line-height:1.65;margin:0}
+.key-point p em{color:var(--gold-light);font-style:italic}
+
+.fig-label{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 16px;display:flex;align-items:center;gap:12px}
+.fig-label::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,rgba(200,161,80,.3),transparent)}
+.fig-note{font-size:12px;color:var(--faint);margin-top:14px;line-height:1.55;font-style:italic}
+
+/* INSTRUCTOR CARD */
+.instructor-card{background:var(--panel);border:1px solid var(--hair);border-radius:18px;padding:32px 30px;margin:8px 0;display:flex;gap:24px;align-items:flex-start}
+.instructor-ava{width:74px;height:74px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-deep));flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:#1a1407}
+.instructor-name{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#fff;margin-bottom:3px}
+.instructor-cred{font-size:12.5px;color:var(--gold-light);letter-spacing:.04em;margin-bottom:14px}
+.instructor-bio{font-size:14.5px;color:var(--muted);line-height:1.7}
+
+/* PROMISE / EXPECT GRID */
+.promise-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:8px 0}
+.promise-card{background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:20px}
+.yle-anim .promise-card{opacity:0;transform:translateY(12px);transition:opacity .45s ease,transform .45s ease}
+.yle-anim .promise-card.vis{opacity:1;transform:none}
+.promise-icon{width:34px;height:34px;border-radius:9px;background:rgba(200,161,80,.13);color:var(--gold-light);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:15px;margin-bottom:12px}
+.promise-h{font-size:14px;font-weight:700;color:#fff;margin-bottom:6px;line-height:1.3}
+.promise-d{font-size:12.5px;color:var(--muted);line-height:1.58}
+
+/* PATH MAP */
+.map-list{display:flex;flex-direction:column;gap:10px;margin:8px 0}
+.map-card{background:var(--panel);border:1px solid var(--hair);border-radius:12px;padding:16px 18px;display:flex;gap:16px;align-items:flex-start}
+.yle-anim .map-card{opacity:0;transform:translateX(-10px);transition:opacity .4s ease,transform .4s ease}
+.yle-anim .map-card.vis{opacity:1;transform:none}
+.map-num{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;color:var(--gold);flex-shrink:0;width:34px}
+.map-h{font-size:14.5px;font-weight:700;color:#fff;margin-bottom:3px}
+.map-d{font-size:12.5px;color:var(--muted);line-height:1.5}
+.map-tag{font-size:9px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:9px;background:rgba(200,161,80,.13);color:var(--gold-light);flex-shrink:0;margin-top:2px}
+
+/* HOW TO NAVIGATE STEPS */
+.nav-steps{display:flex;flex-direction:column;gap:11px;margin:8px 0}
+.nav-step{display:flex;gap:16px;align-items:flex-start;background:var(--panel);border:1px solid var(--hair);border-radius:12px;padding:18px 20px}
+.nav-n{width:32px;height:32px;border-radius:50%;background:rgba(200,161,80,.13);color:var(--gold-light);font-family:'Playfair Display',serif;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nav-h{font-size:14.5px;font-weight:700;color:#fff;margin-bottom:5px}
+.nav-d{font-size:13px;color:var(--muted);line-height:1.62}
+.nav-d b{color:var(--text);font-weight:600}
+
+/* INTENTION / WORKBOOK (reused pattern) */
+.lesson-dash{background:var(--panel);border-radius:18px;padding:30px;margin:0 0 12px;border:1px solid var(--hair)}
+.ld-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;flex-wrap:wrap;gap:12px}
+.ld-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.ld-sub{font-size:14.5px;color:var(--muted);margin-bottom:20px;line-height:1.6}
+.int-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.int-card{border-radius:14px;padding:20px 18px;border:1px solid var(--hair);background:rgba(255,255,255,.025);transition:all .25s;text-align:left}
+.int-card:hover{border-color:rgba(200,161,80,.32)}
+.int-card.selected{border-color:var(--gold);background:rgba(200,161,80,.07)}
+.int-idx{font-family:'Playfair Display',serif;font-size:15px;font-style:italic;color:var(--gold);display:block;margin-bottom:10px}
+.int-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:7px;line-height:1.3}
+.int-text{font-size:12.5px;color:var(--muted);line-height:1.55}
+
+.wb-section{background:var(--panel);border:1px solid var(--hair);border-radius:18px;padding:30px;margin:0 0 12px}
+.wb-hdr{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:7px;font-weight:600}
+.wb-title{font-family:'Playfair Display',serif;font-size:23px;font-weight:600;color:#fff;margin-bottom:14px}
+.wb-intro{font-size:14.5px;color:var(--muted);margin-bottom:22px;line-height:1.62}
+.wb-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wb-field{display:flex;flex-direction:column;gap:8px}
+.wb-lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wb-area{min-height:88px;width:100%;background:rgba(255,255,255,.04);border:1px solid var(--hair);border-radius:10px;padding:13px 15px;font-family:'Inter',sans-serif;font-size:14.5px;color:var(--text);line-height:1.6;resize:vertical;outline:none;transition:border-color .2s,box-shadow .2s}
+.wb-area:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(200,161,80,.12)}
+.wb-area::placeholder{color:var(--faint);font-size:13px}
+.wb-saved{font-size:10.5px;color:var(--muted);margin-top:12px;text-align:right;opacity:0;transition:opacity .3s;letter-spacing:.04em}
+.wb-saved.show{opacity:1}
+
+.chapter-cta{background:linear-gradient(135deg,var(--panel),#1a140a);border:1px solid rgba(200,161,80,.3);border-radius:18px;padding:42px 34px;text-align:center;margin:46px 0 0}
+.cta-pre{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-bottom:10px;font-weight:600}
+.cta-title{font-family:'Playfair Display',serif;font-size:29px;font-weight:600;color:var(--gold-light);margin-bottom:10px;line-height:1.22}
+.cta-sub{font-size:14.5px;color:var(--muted);margin:0}
+.footer-credit{text-align:center;font-size:12px;color:var(--faint);padding:46px 0 8px;line-height:1.75;border-top:1px solid var(--hair);margin-top:52px}
+
+/* RESPONSIVE */
+@media (max-width:680px){
+  .yle{font-size:17px;border-radius:0}
+  .yle-body{padding:6px 20px 56px}
+  .yle-hero-inner{padding:64px 22px 56px}
+  .cover-title-main,.cover-title-gold{font-size:38px}
+  .cover-chapter-title{font-size:24px}
+  .cover-quote{font-size:16px}
+  .yle h2{font-size:26px}
+  .promise-grid,.wb-grid,.int-cards{grid-template-columns:1fr}
+  .instructor-card{flex-direction:column;text-align:center;align-items:center}
+}
+</style>
+
+<div class="yle" id="yleRoot">
+
+  <!-- HERO -->
+  <div class="yle-hero">
+    <div class="yle-hero-bg"></div>
+    <div class="yle-hero-grad"></div>
+    <div class="yle-hero-inner">
+      <div class="cover-eyebrow">Nurse Empire Academy · nurseempire.health</div>
+      <span class="cover-title-main">YOUR LICENSE,</span>
+      <span class="cover-title-gold">Your Empire</span>
+      <div class="cover-rule"></div>
+      <div class="cover-chapter-label">Welcome</div>
+      <div class="cover-chapter-title">You're In. Let's Begin.</div>
+      <div class="cover-quote">"You already have what the market is paying for. This course teaches you the translation."</div>
+      <div class="cover-byline">Alexandra Desbas, MSN, RN · Nurse Empire Academy</div>
+    </div>
+  </div>
+
+  <div class="yle-body">
+
+    <!-- DASHBOARD / INTENTION -->
+    <div class="lesson-dash reveal">
+      <div class="ld-header">
+        <div class="ld-label">Before You Begin</div>
+      </div>
+      <div class="ld-sub">One question to set your compass for the whole course. Your answer shapes how you'll read everything that follows — pick the one that feels most true right now.</div>
+      <div class="int-cards">
+        <button class="int-card" id="int-explore" onclick="yleInt(this,'explore')">
+          <span class="int-idx">01</span>
+          <div class="int-title">I'm exploring what's possible</div>
+          <div class="int-text">I don't have a plan yet. I want to understand the landscape before I commit to a direction.</div>
+        </button>
+        <button class="int-card" id="int-focused" onclick="yleInt(this,'focused')">
+          <span class="int-idx">02</span>
+          <div class="int-title">I have one path in mind</div>
+          <div class="int-text">I already know which chapter I need most. I want to go deep there and use the rest as reference.</div>
+        </button>
+        <button class="int-card" id="int-ready" onclick="yleInt(this,'ready')">
+          <span class="int-idx">03</span>
+          <div class="int-title">I'm ready to build, starting now</div>
+          <div class="int-text">I want the full sequence, in order, with every workbook filled in — the complete transformation.</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- SECTION 01 — WELCOME -->
+    <div class="yle-sec"><span class="yle-sec-idx">01</span><span class="yle-sec-label">Welcome</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>Welcome to Your License, Your Empire</h2>
+      <p class="yle-lead">If you're reading this, you already did the hard part — you decided you're done waiting for permission to build something more.</p>
+      <p>This course exists for one reason: your nursing license is worth more than the bedside salary ceiling suggests, and almost nothing in your training ever taught you how to prove it. Not because you lack the skill — because no one ever translated it for you.</p>
+      <p>Over the next twelve chapters, plus a bonus lesson, we're going to do that translation together. Health tech, legal nurse consulting, per-diem strategy, clinical AI consulting, education and curriculum design, concierge care, and the business, legal, and protective foundation underneath all of it. Real numbers. Real templates. Real tools you can use today, not someday.</p>
+    </div>
+
+    <div class="instructor-card reveal">
+      <div class="instructor-ava">A</div>
+      <div>
+        <div class="instructor-name">Alexandra Desbas, MSN, RN</div>
+        <div class="instructor-cred">Founder, Nurse Empire Academy</div>
+        <div class="instructor-bio">I built this course because I lived every chapter of it — the ceiling, the doubt, the first client, the first "no," and the moment it finally clicked. I'm not teaching theory. I'm handing you the exact playbooks I used and now teach other nurses to use, with the numbers, sources, and scripts included.</div>
+      </div>
+    </div>
+
+    <!-- SECTION 02 — WHAT TO EXPECT -->
+    <div class="yle-sec"><span class="yle-sec-idx">02</span><span class="yle-sec-label">What to Expect</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>What This Course Will Actually Give You</h2>
+      <p>This is not a motivational series. Every chapter follows the same rigorous shape — and every promise below is one you'll see delivered, chapter after chapter.</p>
+    </div>
+
+    <div class="fig-label reveal">What You Get in Every Chapter</div>
+    <div class="promise-grid reveal">
+      <div class="promise-card"><div class="promise-icon">$</div><div class="promise-h">Real, Sourced Numbers</div><div class="promise-d">Salary ranges, growth data, and rates drawn from BLS, professional associations, and current market sources — cited, not invented.</div></div>
+      <div class="promise-card"><div class="promise-icon">&#9998;</div><div class="promise-h">Workbooks You'll Actually Use</div><div class="promise-d">Every chapter has fillable fields that autosave to your browser — building your real plan as you go, not just notes you'll forget.</div></div>
+      <div class="promise-card"><div class="promise-icon">&#8644;</div><div class="promise-h">Interactive Tools &amp; Calculators</div><div class="promise-d">Tax estimators, income builders, resume rewrites, and a final roadmap builder — tools that answer "what does this mean for me," specifically.</div></div>
+      <div class="promise-card"><div class="promise-icon">&#9733;</div><div class="promise-h">Scripts You Can Copy Today</div><div class="promise-d">Cold emails, LinkedIn messages, AI prompts, and templates written and ready — not vague advice to "network more."</div></div>
+    </div>
+
+    <!-- SECTION 03 — THE MAP -->
+    <div class="yle-sec"><span class="yle-sec-idx">03</span><span class="yle-sec-label">The Course Map</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>Your Twelve Chapters, at a Glance</h2>
+      <p>You don't have to take these in order — but if you're not sure where to start, in order is exactly right. Chapters 1–5 build your foundation and protection. Chapters 6–10 open five concrete income paths. Chapters 11–12 bring it all together.</p>
+    </div>
+
+    <div class="fig-label reveal">The Full Roadmap</div>
+    <div class="map-list reveal">
+      <div class="map-card"><span class="map-num">01</span><div style="flex:1"><div class="map-h">Why Right Now Is the Moment</div><div class="map-d">The salary ceiling, your three superpowers, and the eight paths open to your license today.</div></div><span class="map-tag">Foundation</span></div>
+      <div class="map-card"><span class="map-num">02</span><div style="flex:1"><div class="map-h">You Are a Business</div><div class="map-d">The mindset shift from employee to operator — the frame everything else depends on.</div></div><span class="map-tag">Foundation</span></div>
+      <div class="map-card"><span class="map-num">03</span><div style="flex:1"><div class="map-h">Open for Business</div><div class="map-d">LLC, EIN, banking, and contracts — legally real in about two weeks.</div></div><span class="map-tag">Foundation</span></div>
+      <div class="map-card"><span class="map-num">04</span><div style="flex:1"><div class="map-h">The 1099 Nurse</div><div class="map-d">Self-employment tax, quarterly payments, and retirement accounts — with a live calculator.</div></div><span class="map-tag">Foundation</span></div>
+      <div class="map-card"><span class="map-num">05</span><div style="flex:1"><div class="map-h">Nursing Insurance</div><div class="map-d">The coverage gap, and the ~$110/year policy that closes it before your first client.</div></div><span class="map-tag">Protection</span></div>
+      <div class="map-card"><span class="map-num">06</span><div style="flex:1"><div class="map-h">Breaking Into Health Tech</div><div class="map-d">Five role families, $90K–$185K, and the resume translation that beats the ATS.</div></div><span class="map-tag">Path</span></div>
+      <div class="map-card"><span class="map-num">07</span><div style="flex:1"><div class="map-h">Legal Nurse Consulting</div><div class="map-d">$150–$350/hour reviewing records, with real sourcing tools and cold-outreach scripts.</div></div><span class="map-tag">Path</span></div>
+      <div class="map-card"><span class="map-num">08</span><div style="flex:1"><div class="map-h">Remote Per Diem &amp; the PRN Empire</div><div class="map-d">Strategic shift-stacking, plus why every nurse needs life and health insurance of her own.</div></div><span class="map-tag">Path</span></div>
+      <div class="map-card"><span class="map-num">09</span><div style="flex:1"><div class="map-h">Clinical AI Consulting</div><div class="map-d">Advising health systems on AI deployment — the newest, fastest-growing path in the course.</div></div><span class="map-tag">Path</span></div>
+      <div class="map-card"><span class="map-num">10</span><div style="flex:1"><div class="map-h">Nurse Education &amp; Curriculum Design</div><div class="map-d">Becoming a clinical trainer — how hospitals hire, what they pay, and how to build a curriculum.</div></div><span class="map-tag">Path</span></div>
+      <div class="map-card"><span class="map-num">11</span><div style="flex:1"><div class="map-h">Concierge &amp; Direct Care</div><div class="map-d">Building a private patient panel under your own LLC, outside the insurance system.</div></div><span class="map-tag">Path</span></div>
+      <div class="map-card"><span class="map-num">12</span><div style="flex:1"><div class="map-h">Building the Empire</div><div class="map-d">The finale — an interactive roadmap builder that turns everything you've learned into your plan.</div></div><span class="map-tag">Integration</span></div>
+    </div>
+    <div class="fig-note reveal">Plus a Bonus Lesson: the Resource Vault &amp; AI Resume Lab — every important link from the course in one place, and seven copy-ready AI prompts for Claude, Gemini, and ChatGPT.</div>
+
+    <!-- SECTION 04 — HOW TO NAVIGATE -->
+    <div class="yle-sec"><span class="yle-sec-idx">04</span><span class="yle-sec-label">How to Use This Course</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>How to Actually Get Value From This</h2>
+      <p>This course rewards nurses who treat it like a working manual, not a book to finish once. Here's the system that works best.</p>
+    </div>
+
+    <div class="fig-label reveal">Your Simple Operating Instructions</div>
+    <div class="nav-steps reveal">
+      <div class="nav-step"><div class="nav-n">1</div><div><div class="nav-h">Read a chapter start to finish, once</div><div class="nav-d">Every chapter opens with a Table of Contents and a stated Objective. Read the whole thing once before you start filling in workbooks — the full picture makes each tool make sense.</div></div></div>
+      <div class="nav-step"><div class="nav-n">2</div><div><div class="nav-h">Fill in the workbook as you go</div><div class="nav-d">Every chapter's workbook fields <b>autosave to your browser</b> the moment you type. You never have to hit "submit" — just come back later and your notes are there.</div></div></div>
+      <div class="nav-step"><div class="nav-n">3</div><div><div class="nav-h">Use the interactive tools with your real numbers</div><div class="nav-d">The calculators, quizzes, and builders are only useful with <b>your actual situation</b> plugged in — not hypothetical numbers. Be honest with them.</div></div></div>
+      <div class="nav-step"><div class="nav-n">4</div><div><div class="nav-h">Complete the Action Mission before moving on</div><div class="nav-d">Every chapter ends with one specific action for the week. This is the difference between a course you finished and a plan you're actually running.</div></div></div>
+      <div class="nav-step"><div class="nav-n">5</div><div><div class="nav-h">Bookmark the Bonus Lesson</div><div class="nav-d">The Resource Vault &amp; AI Resume Lab is built to be reused every time you apply somewhere new — not a one-time read.</div></div></div>
+    </div>
+
+    <div class="callout">
+      <strong>A Note on Pace</strong>
+      There is no clock running on this course. Some nurses move through all twelve chapters in a weekend; others take a chapter a month while working full-time. Both are correct. What matters is that you complete the Action Mission in each chapter before moving to the next — momentum, not speed, is what builds an empire.
+    </div>
+
+    <!-- SECTION 05 — GROUND RULES -->
+    <div class="yle-sec"><span class="yle-sec-idx">05</span><span class="yle-sec-label">A Few Ground Rules</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>Three Things Worth Knowing Before You Start</h2>
+    </div>
+    <div class="key-point">
+      <p>This course provides business, career, and general educational information. It is <em>not legal, tax, financial, or insurance advice</em> — several chapters name exactly which licensed professional to consult (a CPA, an attorney, a licensed insurance agent) before you make a binding decision.</p>
+    </div>
+    <div class="key-point">
+      <p>Several chapters use AI tools like Claude, Gemini, and ChatGPT as part of the workflow — for resumes, outreach, and research. The standing rule, repeated throughout: <em>never paste patient information, PHI, or your employer's confidential data into any AI tool.</em> Use initials, general descriptions, or public information only.</p>
+    </div>
+    <div class="key-point">
+      <p>Every number in this course — salaries, rates, growth projections — is sourced and dated, but markets shift. Treat every figure as a <em>well-researched starting point</em> for your own market, not a guarantee.</p>
+    </div>
+
+    <!-- WORKBOOK -->
+    <div class="wb-section reveal">
+      <div class="wb-hdr">Welcome Workbook</div>
+      <div class="wb-title">Before You Open Chapter 1</div>
+      <div class="wb-intro">Three quick questions to anchor why you're here. Come back and re-read this after Chapter 12 — it's a good way to measure how far you've come. Notes save automatically to your browser.</div>
+      <div class="wb-grid">
+        <div class="wb-field">
+          <label class="wb-lbl">Why I Enrolled — Today's Honest Answer</label>
+          <textarea class="wb-area" data-key="why" placeholder="Not the polished version. What's actually true about why you're here right now?" oninput="yleSave('why',this.value)"></textarea>
+        </div>
+        <div class="wb-field">
+          <label class="wb-lbl">The Chapter I'm Most Drawn To</label>
+          <textarea class="wb-area" data-key="drawn" placeholder="Which path already has your attention? You can start there if you want." oninput="yleSave('drawn',this.value)"></textarea>
+        </div>
+        <div class="wb-field" style="grid-column:1/-1">
+          <label class="wb-lbl">One Thing I Want to Be True in 12 Months</label>
+          <textarea class="wb-area" data-key="future" placeholder="Be specific. What does 'it worked' actually look like for you?" oninput="yleSave('future',this.value)" style="min-height:64px"></textarea>
+        </div>
+      </div>
+      <div class="wb-saved" id="wbSaved">&#x2713; Notes saved to your browser</div>
+    </div>
+
+    <!-- CTA -->
+    <div class="chapter-cta">
+      <div class="cta-pre">You have everything you need to begin</div>
+      <div class="cta-title">Continue to Chapter 1 — Why Right Now Is the Moment</div>
+      <p class="cta-sub">The market window, the real math on the salary ceiling, and the first reframe that changes how you see your license.</p>
+    </div>
+
+    <div class="footer-credit">
+      Your License, Your Empire · Welcome · Alexandra Desbas, MSN, RN · Nurse Empire Academy<br>
+      &copy; 2026 Nurse Empire Academy. All rights reserved. For enrolled students only.<br>
+      This course provides general educational and career information and is not legal, tax, financial, or insurance advice. Consult a licensed professional for guidance specific to your situation.
+    </div>
+
+  </div><!-- /yle-body -->
+</div><!-- /yle -->
+
+<script>
+(function(){
+  var root = document.getElementById('yleRoot');
+  if(!root) return;
+  root.classList.add('yle-anim');
+
+  function revealAll(){
+    root.classList.add('yle-shown');
+    root.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); });
+    root.querySelectorAll('.promise-card,.map-card').forEach(function(c){ c.classList.add('vis'); });
+  }
+  if('IntersectionObserver' in window){
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); ro.unobserve(e.target); } });
+    },{threshold:0.1});
+    root.querySelectorAll('.reveal').forEach(function(el){ ro.observe(el); });
+    setTimeout(revealAll, 1100);
+    window.addEventListener('scroll', revealAll, { once:true, passive:true });
+    root.querySelectorAll('.promise-grid, .map-list').forEach(function(g){
+      var o = new IntersectionObserver(function(e){ e.forEach(function(n){ if(n.isIntersecting){ n.target.querySelectorAll('.promise-card,.map-card').forEach(function(c,i){ setTimeout(function(){ c.classList.add('vis'); }, i*60); }); o.disconnect(); } }); },{threshold:0.1});
+      o.observe(g);
+    });
+  } else { revealAll(); }
+
+  /* INTENTION */
+  window.yleInt = function(card,type){
+    root.querySelectorAll('.int-card').forEach(function(c){ c.classList.remove('selected'); });
+    card.classList.add('selected');
+    try{ localStorage.setItem('nea_welcome_intention', type); }catch(e){}
+  };
+
+  /* WORKBOOK */
+  window.yleSave = function(key,val){
+    try{ localStorage.setItem('nea_welcome_'+key, val); }catch(e){}
+    var n = document.getElementById('wbSaved');
+    if(n){ n.classList.add('show'); clearTimeout(n._t); n._t = setTimeout(function(){ n.classList.remove('show'); }, 1800); }
+  };
+  try{
+    root.querySelectorAll('[data-key]').forEach(function(el){ var v = localStorage.getItem('nea_welcome_'+el.getAttribute('data-key')); if(v) el.value = v; });
+    var intent = localStorage.getItem('nea_welcome_intention');
+    if(intent){ var ie = document.getElementById('int-'+intent); if(ie) ie.classList.add('selected'); }
+  }catch(e){}
+})();
+</script>
+<!-- =========================== PASTE END =========================== -->
+
+</body>
+</html>
